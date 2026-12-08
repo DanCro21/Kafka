@@ -1,4 +1,4 @@
-# Práctica de Apache Kafka, MongoDB y Spark Structured Streaming
+# Práctica de Kafka
 
 Repositorio con los scripts correspondientes a las actividades prácticas de transmisión de eventos en tiempo real con Apache Kafka (modo KRaft), persistencia en MongoDB y analítica con PySpark Structured Streaming.
 
